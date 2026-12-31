@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Six Pieces of Fortuna</title>
+<!-- This page is PUBLIC, including tabs nobody has clicked. Keep DM secrets out of it.
+     To edit a district, find its name in capitals below and change the text between the tags. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=IM+Fell+English+SC&display=swap">
+<style>
+:root { --ink:#0c0e0f; --cream:#d8ceb6; --brass:#b9974f; --gold:#d9ad4a; --edge:#6e5a2e; --sea:#7fd1c1; }
+* { box-sizing:border-box; }
+body { margin:0; padding:6px; background:var(--ink); color:var(--cream); font:18px/1.65 "Crimson Text",Georgia,serif; }
+[role=tablist] { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:12px; }
+[role=tab] { font:19px/1.2 "IM Fell English SC",Georgia,serif; color:var(--cream); background:#14191a; border:1px solid #3d3320; padding:9px 8px 11px; cursor:pointer; transition:color .2s,border-color .2s,background .2s; }
+[role=tab] small { display:block; font:14px/1.3 "Crimson Text",Georgia,serif; color:#a3987d; }
+[role=tab]:hover { color:var(--sea); border-color:var(--edge); }
+[role=tab][aria-selected=true] { color:#f0dca4; background:linear-gradient(#4a1714,#2a0e0c); border-color:var(--brass); }
+[role=tab][aria-selected=true] small { color:#d9c08a; }
+:focus-visible { outline:2px solid var(--sea); outline-offset:2px; }
+[role=tabpanel] { background:radial-gradient(ellipse at top,#16282a,#0f1718 55%,#0c0e0f); border:1px solid var(--edge); padding:22px 28px 26px; }
+[role=tabpanel][hidden] { display:none; }
+h2 { margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid #5a4a28; font:400 34px/1.15 "IM Fell English SC",Georgia,serif; color:#e8dcb8; letter-spacing:1px; }
+img { display:block; width:100%; max-height:260px; object-fit:cover; border:2px solid var(--edge); margin-bottom:16px; }
+dl { display:flex; flex-wrap:wrap; gap:10px 40px; margin:0 0 14px; }
+dt { color:var(--brass); font-size:16px; line-height:1.3; }
+dd { margin:0; font-weight:600; line-height:1.35; }
+dd span { display:block; font-weight:400; font-style:italic; }
+p { margin:0 0 12px; }
+a { color:var(--gold); } a:hover { color:var(--sea); }
+blockquote { margin:18px 0 0; padding:16px 20px; font-style:italic; color:#2a1d10; background:radial-gradient(ellipse at center,#d9c79c,#c3ab78 65%,#a58a58); border-left:6px solid #6b1f1a; }
+cite { display:block; margin-top:4px; font-style:normal; font-weight:600; }
+@media (max-width:480px) { [role=tablist] { grid-template-columns:repeat(2,1fr); } [role=tabpanel] { padding:18px; } }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+  <div role="tablist" aria-label="Districts of Fortuna">
+    <button role="tab" id="tab-gilded-row" aria-controls="gilded-row" aria-selected="true"><small>1st Piece</small>Gilded Row</button>
+    <button role="tab" id="tab-arcane-archive" aria-controls="arcane-archive" aria-selected="false" tabindex="-1"><small>2nd Piece</small>Arcane Archive</button>
+    <button role="tab" id="tab-botany-lane" aria-controls="botany-lane" aria-selected="false" tabindex="-1"><small>3rd Piece</small>Botany Lane</button>
+    <button role="tab" id="tab-mystery-bay" aria-controls="mystery-bay" aria-selected="false" tabindex="-1"><small>4th Piece</small>Mystery Bay</button>
+    <button role="tab" id="tab-cutpurse-quay" aria-controls="cutpurse-quay" aria-selected="false" tabindex="-1"><small>5th Piece</small>Cutpurse Quay</button>
+    <button role="tab" id="tab-hullgate" aria-controls="hullgate" aria-selected="false" tabindex="-1"><small>6th Piece</small>Hullgate</button>
+  </div>
+
+  <!-- ===== GILDED ROW ===== -->
+  <section role="tabpanel" id="gilded-row" aria-labelledby="tab-gilded-row" tabindex="0">
+    <h2>Gilded Row</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>Sean Longhart<span>Pirate King of the Gilded Coats</span></dd></div>
+      <div><dt>Location</dt><dd>North, beside the Arcane Archive</dd></div>
+    </dl>
+    <p>The trade and merchant district of Fortuna, and one of the most crowded bazaars on the sea. Weapons, armor, potions and magic items change hands here. Little of it is the best Fortuna has to offer, but nowhere is it easier to buy.</p>
+    <p>Expect to be shouted at, shoved, and perhaps robbed. The Gilded Coats police the Row in white coats lined with fool's gold, but only to keep it running.</p>
+  </section>
+
+  <!-- ===== ARCANE ARCHIVE ===== -->
+  <section role="tabpanel" id="arcane-archive" aria-labelledby="tab-arcane-archive" tabindex="0" hidden>
+    <h2>Arcane Archive</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>Maggie Magnus<span>Pirate Queen of the Silver Seacasters</span></dd></div>
+      <div><dt>Location</dt><dd>Northeast</dd></div>
+    </dl>
+    <p>A small town within Fortuna where spellcasters gather. Books drift through the walkways between shops for anyone to read, and the potions and magic items sold here far surpass those of Gilded Row.</p>
+    <p>Newcomers learn to harness magic in the Spellweaving Yard. Above it all stands the Warding Anchor, an old lighthouse whose spell keeps unmarked ships away. Patrolling constructs put a quick end to any fighting.</p>
+  </section>
+
+  <!-- ===== BOTANY LANE ===== -->
+  <section role="tabpanel" id="botany-lane" aria-labelledby="tab-botany-lane" tabindex="0" hidden>
+    <h2>Botany Lane</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>Hemrick Blackeye<span>Pirate King of the Marauders</span></dd></div>
+      <div><dt>Location</dt><dd>West, in the crevices of Tortuga's stone</dd></div>
+    </dl>
+    <p>The most dangerous district in Fortuna, overgrown with rare and carnivorous plants such as Vile Maneaters and Snapwyrms. One open pathway is safe for everyone, kept by Hemrick to share his love of exotic flora.</p>
+    <p>The Lane sells food, medicine and its most sought-after crop, Searoot, which slows Salt Sickness when eaten daily. People say it tastes like a rubber shoe covered in dung.</p>
+    <blockquote>The more dangerous flora have potent chemicals, but getting close enough to extract them is the real test of a green thumb.<cite>Hemrick Blackeye</cite></blockquote>
+  </section>
+
+  <!-- ===== MYSTERY BAY ===== -->
+  <section role="tabpanel" id="mystery-bay" aria-labelledby="tab-mystery-bay" tabindex="0" hidden>
+    <h2>Mystery Bay</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>The Sender<span>Pirate King of the Tithebearers</span></dd></div>
+      <div><dt>Location</dt><dd>South</dd></div>
+    </dl>
+    <p>The shipyard of Fortuna, where experienced hands build the marked ships that sail under the Pieces. Strange mechanical assemblers work beside them, and the Silver Seacasters place the mark on each finished hull.</p>
+    <p>The Tithebearers, known to most as Fogmen, are often seen here and never speak. The Bay has almost no law, and it earned its name from the people who disappear in it.</p>
+  </section>
+
+  <!-- ===== CUTPURSE QUAY ===== -->
+  <section role="tabpanel" id="cutpurse-quay" aria-labelledby="tab-cutpurse-quay" tabindex="0" hidden>
+    <h2>Cutpurse Quay</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>Talia “Two Shot” Kenwey<span>Pirate Queen of the Blackhands</span></dd></div>
+    </dl>
+    <p>The black market of Fortuna. Stolen goods find a buyer here, and coin that survives the fences is usually lost at the gambling tables.</p>
+  </section>
+
+  <!-- ===== HULLGATE ===== -->
+  <section role="tabpanel" id="hullgate" aria-labelledby="tab-hullgate" tabindex="0" hidden>
+    <h2>Hullgate</h2>
+    <!-- To add a picture, put this on its own line here:
+         <img src="PASTE-IMAGE-LINK" alt="Describe the picture"> -->
+    <dl>
+      <div><dt>Ruler</dt><dd>Farrady Parry<span>Pirate King of the Ruffians</span></dd></div>
+    </dl>
+    <p>Home to brawlers, bounty hunters and hired muscle. Fighting pits draw the crowds, and the salvage yards pick over whatever the sea sends back.</p>
+  </section>
+
+<script>
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function show(tab, focus) {
+  tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', on);
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  if (focus) tab.focus();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => show(t));
+  t.addEventListener('keydown', e => {
+    const step = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+    if (step) { e.preventDefault(); show(tabs[(i + step + tabs.length) % tabs.length], true); }
+  });
+});
+</script>
+</body>
+</html>
